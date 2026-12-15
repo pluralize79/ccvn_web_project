@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko-KR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCVN Editor</title>
+    <link rel="stylesheet" href="./css/text.css">
+</head>
+<body>
+    <div class="tts-export-container">
+
+        <section class="html">
+            <h3>HTML 선택</h3>
+
+            <label>
+                HTML 파일
+                <input type="file" id="ttsHtmlFile" accept=".html">
+            </label>
+        </section>
+
+        <section class="json">
+            <h3>JSON 선택</h3>
+
+            <label>
+                JSON 파일
+                <input type="file" id="ttsJsonFile" accept=".json">
+            </label>
+        </section>
+
+        <div class="export">
+            <button id="ttsExportButton">
+                TTS용 텍스트 파일 내보내기
+            </button>
+        </div>
+
+        <p id="ttsExportStatus"></p>
+
+    </div>
+
+    <script src="./js/text.js"></script>
+</body>
