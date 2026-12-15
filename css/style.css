@@ -178,6 +178,10 @@ color: #dc004e;
     cursor: pointer;
 }
 
+#jsonButton:hover {
+    background-color: #555;
+}
+
 #textButton {
     align-self: flex-start;
     padding: 10px 16px;
@@ -187,6 +191,10 @@ color: #dc004e;
     color: #fff;
     font-size: 14px;
     cursor: pointer;
+}
+
+#textButton:hover {
+    background-color: #555;
 }
 
 #ccvnButton {
